@@ -1,4 +1,4 @@
-/* ================= VARIÁVEIS DE CORES E ESTILO RETRÔ ================= */
+/* ================= VARIÁVEIS DE CORES ================= */
 :root {
   /* Paleta principal: roxo, branco e cinza escuro */
   --roxo-principal: #7C3AED;
