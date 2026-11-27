@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Define a codificação de caracteres para acentos e cedilha funcionarem corretamente -->
+  <meta charset="UTF-8">
+  <!-- Garante que a largura acompanhe a tela do celular ou computador -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vinicius.dev | ADS, Tecnologia e Política Brasileira</title>
+
+  <!-- Importa fontes retrô geométricas do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Vincula o arquivo externo de estilos CSS3 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= CABEÇALHO E MENU DE NAVEGAÇÃO ================= -->
+  <header class="cabecalho">
+    <div class="container nav-container">
+      <!-- Marca pessoal do site -->
+      <a href="#inicio" class="logo">
+        <span class="logo-badge">BR</span>
+        vinicius<span class="destaque-roxo">.dev</span>
+      </a>
+
+      <!-- Menu principal com âncoras para as seções da página -->
+      <nav aria-label="Menu Principal">
+        <ul class="menu-lista">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre Mim</a></li>
+          <li><a href="#conteudos">Conteúdos</a></li>
+          <li><a href="#contato" class="btn-nav">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal da página -->
+  <main>
+
+    <!-- ================= SEÇÃO INICIAL (APRESENTAÇÃO PESSOAL) ================= -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <!-- Coluna esquerda: apresentação pessoal e hobby político -->
+        <div class="hero-texto">
+          <span class="etiqueta-retro"> BRASÍLIA - DF</span>
+          <h1>Código, Estudos e <span class="marca-texto">Política Brasileira</span> 
+          <p>
+            Espaço pessoal onde compartilho o que estudo em Desenvolvimento de Sistemas
+            e, principalmente, o meu interesse constante pela política brasileira: leituras, curiosidades,
+            análises de cenário e o funcionamento das instituições.
+          </p>
+          <!-- Botões de chamada para ação (CTA) -->
+          <div class="hero-botoes">
+            <a href="#conteudos" class="btn btn-primario">Conheça nosso conteúdo</a>
+            <a href="#sobre" class="btn btn-secundario">Saiba mais</a>
+          </div>
+        </div>
+
+        <!-- Coluna direita: cartão retrô com resumo do hobby (sem venda ou produto) -->
+        <div class="hero-card-visual">
+          <div class="card-janela">
+            <!-- Barra superior simulando janela retrô -->
+            <div class="janela-topo">
+              <span class="bolinha"></span>
+              <span class="bolinha"></span>
+              <span class="bolinha"></span>
+              <span class="janela-titulo">INTERESSES</span>
+            </div>
+            <!-- Conteúdo interno do cartão -->
+            <div class="janela-corpo">
+              <p class="status-tag">● INTERESSE PESSOAL & ESTUDO</p>
+              <h3>O que eu acompanho </h3>
+              <ul class="lista-vantagens">
+                 <li>✔ Lógica de programação, bancos de dados e desenvolvimento web</li>
+                 <li>✔ Fundamentos de Inteligência Artificial e dados</li>
+                <li>✔ Dinâmica do Congresso Nacional</li>
+                <li>✔ Princípios da democracia e atualidades</li>
+              </ul>
+              <div class="preco-box">
+                <span class="preco-label">PROPÓSITO:</span>
+                <span class="preco-valor">PORTAL PESSOAL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAIXA DECORATIVA ================= -->
+    <div class="faixa-divisoria">
+      <p>★ SOFTWARE ★ DEMOCRACIA ★ POLITICA ★ INTELIGENCIA ARTIFICIAL ★</p>
+    </div>
+
+    <!-- ================= SEÇÃO SOBRE MIM ================= -->
+    <section id="sobre" class="sobre">
+      <div class="container sobre-grid">
+        <!-- Cartão lateral com os dados pessoais solicitados -->
+        <aside class="cracha-perfil">
+          <div class="cracha-furo"></div>
+          <div class="cracha-header">PERFIL PESSOAL</div>
+          <div class="cracha-avatar">V.A.</div>
+          <h2>Vinicius</h2>
+          <p class="cracha-subtitulo">Estudante de ADS </p>
+          <ul class="cracha-dados">
+            <li><strong>Idade:</strong> 24 anos</li>
+            <li><strong>Formação:</strong> Análise e Desenvolvimento de Sistemas</li>
+            <li><strong>Instituição:</strong> UDF</li>
+            <li><strong>Hobby:</strong> Política brasileira</li>
+          </ul>
+        </aside>
+
+        <!-- Texto explicando a trajetória e o interesse por política -->
+        <div class="sobre-texto">
+          <span class="etiqueta-roxa">SOBRE MIM</span>
+          <h2>24 anos, estudante de ADS </h2>
+          <p>
+            Tenho <strong>24 anos</strong> e curso <strong>Análise e Desenvolvimento de Sistemas</strong> na
+            <strong>UDF</strong>. Além da rotina de programação, lógica e desenvolvimento de software, a
+            <strong>política brasileira</strong> é o meu principal hobby e assunto favorito para ler, pesquisar
+            e trocar ideias.
+          </p>
+          <p>
+            Este site reúne um pouco desse olhar pessoal sobre o cenário político do país, organizado em
+            abas e tópicos que despertam a minha curiosidade no dia a dia.
+          </p>
+          <a href="#conteudos" class="btn btn-primario">Ver tópicos de política</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO CONTEÚDOS (ABAS / CARDS DE POLÍTICA) ================= -->
+    <section id="conteudos" class="conteudos">
+      <div class="container">
+        <div class="secao-cabecalho">
+          <span class="etiqueta-retro">TÓPICOS</span>
+          <h2>Conteúdos sobre Política Brasileira</h2>
+          <p>Áreas temáticas que eu acompanho por interesse pessoal sobre o cenário político do Brasil.</p>
+        </div>
+
+        <!-- Grade de cards para cada tema -->
+        <div class="cards-grid">
+          <!-- Card 1: Democracia -->
+          <article class="card-tema card-roxo-claro">
+            <div class="card-topo">
+              <span class="card-numero">01</span>
+              <span class="card-selo">DEMOCRACIA</span>
+            </div>
+            <h3>Democracia</h3>
+            <p>
+              Anotações e leituras sobre participação cidadã, instituições democráticas, divisão de poderes e direitos fundamentais.
+            </p>
+            <a href="#sobre" class="btn btn-card">Saiba mais →</a>
+          </article>
+
+          <!-- Card 2: Eleições -->
+          <article class="card-tema card-branco">
+            <div class="card-topo">
+              <span class="card-numero">02</span>
+              <span class="card-selo">SOFTWARE</span>
+            </div>
+            <h3>Software</h3>
+            <p>
+              Estudos e anotações de ADS sobre lógica, arquitetura de aplicações, bases de dados e boas práticas no desenvolvimento de sistemas.
+            </p>
+            <a href="#sobre" class="btn btn-card">Saiba mais →</a>
+          </article>
+
+          <!-- Card 3: Congresso Nacional -->
+          <article class="card-tema card-roxo-claro">
+            <div class="card-topo">
+              <span class="card-numero">03</span>
+              <span class="card-selo">LEGISLATIVO</span>
+            </div>
+            <h3>Congresso Nacional</h3>
+            <p>
+              Observações sobre o funcionamento da Câmara dos Deputados e do Senado Federal, tramitação de projetos e comissões.
+            </p>
+            <a href="#sobre" class="btn btn-card">Saiba mais →</a>
+          </article>
+
+          <!-- Card 4: Atualidades -->
+          <article class="card-tema card-branco">
+            <div class="card-topo">
+              <span class="card-numero">04</span>
+              <span class="card-selo">INTELIGENCIA ARTIFICIAL</span>
+            </div>
+            <h3>IA</h3>
+            <p>
+              Explorações sobre modelos de IA, análise de dados, automação e os impactos das tecnologias inteligentes no dia a dia e no debate público. e movimentos do cenário político recente.
+            </p>
+            <a href="#sobre" class="btn btn-card">Saiba mais →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO CONTATO ================= -->
+    <section id="contato" class="contato">
+      <div class="container contato-box">
+        <div class="contato-info">
+          <span class="etiqueta-branca">CONTATO</span>
+          <h2>Quer trocar ideias sobre política ou tecnologia?</h2>
+          <p>
+            Deixe uma mensagem caso queira conversar sobre algum tema de política brasileira, indicar leituras ou falar sobre o projeto.
+          </p>
+        </div>
+
+        <!-- Formulário estático de contato em HTML5 -->
+        <form class="contato-form" action="#" method="post">
+          <div class="campo-grupo">
+            <label for="nome">Seu Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="email">Seu E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+              <option value="democracia">Democracia</option>
+              <option value="eleicoes">Eleições</option>
+              <option value="congresso">Congresso Nacional</option>
+              <option value="atualidades">Atualidades</option>
+            </select>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Escreva sua mensagem..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primario btn-largura-total">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= RODAPÉ ACADÊMICO ================= -->
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div class="rodape-marca">
+        <strong>vinicius.dev</strong>
+        <p>Projeto pessoal e acadêmico.</p>
+      </div>
+      <div class="rodape-academico">
+        <p><strong>Projeto Acadêmico</strong> — Análise e Desenvolvimento de Sistemas</p>
+        <p><strong>UDF</strong> • Vinicius (24 anos)</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+/* Remove margens e espaçamentos padrão do navegador para evitar diferenças visuais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Faz a rolagem da página ser suave ao clicar nos links do menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Configurações gerais do corpo do site: fonte, cor de fundo e cor do texto */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f6; /* Cinza muito claro para o fundo */
+    color: #333333;            /* Cinza escuro para leitura confortável */
+    line-height: 1.6;          /* Espaçamento entre as linhas do texto */
+}
+
+/* Classe reutilizável para centralizar o conteúdo e limitar a largura máxima */
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto; /* Centraliza horizontalmente */
+}
+
+/* Estilização do Cabeçalho */
+header {
+    background-color: #4a148c; /* Tom de roxo escuro e discreto */
+    color: #ffffff;            /* Texto branco */
+    padding: 25px 0;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* Estilização do Menu de Navegação */
+nav ul {
+    list-style: none; /* Remove as bolinhas da lista */
+    display: flex;    /* Coloca os itens lado a lado */
+    justify-content: center;
+    gap: 20px;        /* Espaço entre os links */
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* Efeito simples ao passar o mouse sobre os links do menu */
+nav a:hover {
+    background-color: #6a1b9a; /* Roxo um pouco mais claro */
+}
+
+/* Estilização dos blocos (seções) de conteúdo */
+.cartao {
+    background-color: #ffffff; /* Fundo branco */
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;        /* Cantos levemente arredondados */
+    border-left: 5px solid #6a1b9a; /* Detalhe roxo na lateral esquerda */
+}
+
+/* Destaque sutil na primeira seção */
+.destaque {
+    border-left: 5px solid #4a148c;
+}
+
+/* Estilização dos títulos de cada seção */
+section h2 {
+    color: #4a148c;
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+}
+
+/* Espaçamento entre parágrafos */
+section p {
+    margin-bottom: 10px;
+}
+
+/* Remove a margem do último parágrafo dentro de cada seção */
+section p:last-child {
+    margin-bottom: 0;
+}
+
+/* Estilização do Rodapé */
+footer {
+    background-color: #2c2c2c; /* Cinza escuro */
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* Responsividade: ajustes para telas pequenas (celulares) */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    nav ul {
+        flex-direction: column; /* Empilha os itens do menu verticalmente */
+        gap: 10px;
+    }
+
+    .cartao {
+        padding: 20px;
+    }
+}
